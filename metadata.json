@@ -1,0 +1,6 @@
+{
+  "name": "The Baker & Co",
+  "description": "Authentic French patisserie in Eranhipalam, Kozhikode. Artisanal brownies, tiramisu, burnt Basque cheesecake, tarts, and celebration cakes crafted daily since 2019.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
